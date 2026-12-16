@@ -1,0 +1,8 @@
+# OpenCV / MediaPipe hand tracking
+opencv-python>=4.8
+numpy>=1.24
+mediapipe>=0.10
+
+# Windows system volume control (Windows-only dependencies)
+pycaw; sys_platform == "win32"
+comtypes; sys_platform == "win32"
